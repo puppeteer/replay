@@ -59,7 +59,7 @@ function format(
             continue;
           }
           buffer.push(indent.repeat(level));
-          buffer.push(key);
+          buffer.push(formatPropertyKey(key));
           buffer.push(': ');
           format(value, buffer, level + 1, indent);
           if (i !== keys.length - 1) {
@@ -75,6 +75,15 @@ function format(
       throw new Error('Unknown object type');
   }
   return buffer;
+}
+
+function formatPropertyKey(key: string): string {
+  if (/^[$_\p{ID_Start}][$\u200C\u200D\p{ID_Continue}]*$/u.test(key)) {
+    return key;
+  }
+  const literal = formatAsJSLiteral(key);
+  // Template literals are only valid as computed property names.
+  return literal.startsWith('`') ? `[${literal}]` : literal;
 }
 
 // Taken from https://source.chromium.org/chromium/chromium/src/+/main:third_party/devtools-frontend/src/front_end/core/platform/string-utilities.ts;l=29;drc=111134437ee51d74433829bed0088f7239e18867.

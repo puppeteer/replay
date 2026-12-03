@@ -357,29 +357,25 @@ const waitForElementHelper = `async function waitForElement(step, frame, timeout
   }[operator];
   await waitForFunction(async () => {
     const elements = await querySelectorsAll(step.selectors, frame);
-    let result = compFn(elements.length, count);
+    let matchingCount = elements.length;
     const elementsHandle = await frame.evaluateHandle((...elements) => {
       return elements;
     }, ...elements);
     await Promise.all(elements.map((element) => element.dispose()));
-    if (result && (properties || attributes)) {
-      result = await elementsHandle.evaluate(
+    if (properties || attributes) {
+      matchingCount = await elementsHandle.evaluate(
         (elements, properties, attributes) => {
-          for (const element of elements) {
-            if (attributes) {
-              for (const [name, value] of Object.entries(attributes)) {
-                if (element.getAttribute(name) !== value) {
-                  return false;
-                }
-              }
+          return elements.filter((element) => {
+            if (
+              attributes &&
+              Object.entries(attributes).some(
+                ([name, value]) => element.getAttribute(name) !== value
+              )
+            ) {
+              return false;
             }
-            if (properties) {
-              if (!isDeepMatch(properties, element)) {
-                return false;
-              }
-            }
-          }
-          return true;
+            return !properties || isDeepMatch(properties, element);
+          }).length;
 
           function isDeepMatch(a, b) {
             if (a === b) {
@@ -404,7 +400,7 @@ const waitForElementHelper = `async function waitForElement(step, frame, timeout
       );
     }
     await elementsHandle.dispose();
-    return result === visible;
+    return compFn(matchingCount, count) === visible;
   }, timeout);
 }
 

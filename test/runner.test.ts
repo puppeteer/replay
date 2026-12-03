@@ -721,6 +721,93 @@ describe('Runner', () => {
         2
       );
     });
+    it('should count only elements matching the requested attributes and properties', async () => {
+      await page.setContent(`
+        <button class="item" data-ready="yes" data-stage="done"></button>
+        <button class="item" data-ready="yes" data-stage="pending"></button>
+        <button class="item" data-ready="no" data-stage="done"></button>
+      `);
+
+      const type = StepType.WaitForElement;
+      const selectors = ['.item'];
+      const attributes = { 'data-ready': 'yes' };
+      const properties = { dataset: { stage: 'done' } };
+      const runner = await createRunner(
+        {
+          title: 'count matching elements',
+          timeout: 500,
+          steps: [
+            { type, selectors, count: 3, operator: '==' },
+            { type, selectors, count: 2, operator: '==', attributes },
+            { type, selectors, count: 2, operator: '>=', properties },
+            {
+              type,
+              selectors,
+              count: 1,
+              operator: '==',
+              attributes,
+              properties,
+            },
+            {
+              type,
+              selectors,
+              count: 1,
+              operator: '<=',
+              attributes,
+              properties,
+            },
+            {
+              type,
+              selectors,
+              count: 0,
+              operator: '==',
+              attributes: { 'data-ready': 'missing' },
+            },
+          ],
+        },
+        new PuppeteerRunnerExtension(browser, page)
+      );
+
+      assert.ok(await runner.run());
+    });
+
+    it('should invert whether the count of filtered elements matches', async () => {
+      await page.setContent(`
+        <button class="item" data-ready="yes"></button>
+        <button class="item" data-ready="no"></button>
+      `);
+
+      const type = StepType.WaitForElement;
+      const selectors = ['.item'];
+      const runner = await createRunner(
+        {
+          title: 'invert count of matching elements',
+          timeout: 500,
+          steps: [
+            {
+              type,
+              selectors,
+              operator: '==',
+              count: 0,
+              visible: false,
+              attributes: { 'data-ready': 'yes' },
+            },
+            {
+              type,
+              selectors,
+              operator: '==',
+              count: 1,
+              visible: false,
+              attributes: { 'data-ready': 'yes' },
+            },
+          ],
+        },
+        new PuppeteerRunnerExtension(browser, page)
+      );
+
+      await assert.rejects(runner.run(), /waitForElement timed out/);
+    });
+
     it('should work with hidden', async () => {
       const runner = await createRunner(
         {

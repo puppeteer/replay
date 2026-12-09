@@ -42,6 +42,23 @@ describe('JSONUtils', () => {
     assert.deepStrictEqual(Function(`'use strict';return (${str})`)(), json);
   });
 
+  it('should preserve keys that are not JavaScript identifiers', () => {
+    const json = {
+      attributes: {
+        'data-testid': 'submit',
+        'with spaces': 'value',
+        '007': 'leading zeros',
+        '': 'empty name',
+        ['mix \'single\' and "double" quotes']: 'quoted name',
+        'title\nline': 'line break',
+        café: 'unicode identifier',
+      },
+    };
+
+    const str = formatJSONAsJS(json, '  ');
+    assert.deepStrictEqual(Function(`'use strict';return (${str})`)(), json);
+  });
+
   it('should properly escape <script>', async (t) => {
     t.assert.snapshot(
       formatJSONAsJS(

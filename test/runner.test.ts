@@ -771,30 +771,46 @@ describe('Runner', () => {
       assert.ok(await runner.run());
     });
 
-    it('should invert whether the count of filtered elements matches', async () => {
+    it('should succeed when the inverted filter count is different', async () => {
       await page.setContent(`
         <button class="item" data-ready="yes"></button>
         <button class="item" data-ready="no"></button>
       `);
 
-      const type = StepType.WaitForElement;
-      const selectors = ['.item'];
       const runner = await createRunner(
         {
-          title: 'invert count of matching elements',
+          title: 'invert a different matching count',
           timeout: 500,
           steps: [
             {
-              type,
-              selectors,
+              type: StepType.WaitForElement,
+              selectors: ['.item'],
               operator: '==',
               count: 0,
               visible: false,
               attributes: { 'data-ready': 'yes' },
             },
+          ],
+        },
+        new PuppeteerRunnerExtension(browser, page)
+      );
+      await runner.run();
+    });
+
+    it('should time out when the inverted filter count is equal', async () => {
+      await page.setContent(`
+        <button class="item" data-ready="yes"></button>
+        <button class="item" data-ready="no"></button>
+      `);
+
+      const runner = await createRunner(
+        {
+          title: 'invert an equal matching count',
+          timeout: 500,
+          steps: [
             {
-              type,
-              selectors,
+              type: StepType.WaitForElement,
+              selectors: ['.item'],
               operator: '==',
               count: 1,
               visible: false,
@@ -804,8 +820,28 @@ describe('Runner', () => {
         },
         new PuppeteerRunnerExtension(browser, page)
       );
-
       await assert.rejects(runner.run(), /waitForElement timed out/);
+    });
+
+    it('should count zero elements when no selector finds any', async () => {
+      await page.setContent('<button></button>');
+      const runner = await createRunner(
+        {
+          title: 'count zero selector hits',
+          timeout: 500,
+          steps: [
+            {
+              type: StepType.WaitForElement,
+              selectors: ['.not-present'],
+              operator: '==',
+              count: 0,
+              attributes: { 'data-ready': 'yes' },
+            },
+          ],
+        },
+        new PuppeteerRunnerExtension(browser, page)
+      );
+      await runner.run();
     });
 
     it('should work with hidden', async () => {

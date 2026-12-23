@@ -6,6 +6,7 @@
 
 import { describe, it } from 'node:test';
 import assert from 'node:assert';
+import { spawnSync } from 'node:child_process';
 import { parseSourceMap, stringify, stripSourceMap } from '../src/stringify.js';
 import { StringifyExtension } from '../src/StringifyExtension.js';
 import { StepType } from '../src/Schema.js';
@@ -40,6 +41,26 @@ describe('stringify', () => {
       ],
     };
     t.assert.snapshot(await stringify(flow));
+  });
+
+  it('should export valid JavaScript for waitForElement attribute names', async () => {
+    const script = await stringify({
+      title: 'Wait for a submit button',
+      steps: [
+        {
+          type: StepType.WaitForElement,
+          selectors: [['#submit']],
+          attributes: { 'data-testid': 'submit' },
+        },
+      ],
+    });
+
+    const { status, stderr } = spawnSync(
+      process.execPath,
+      ['--check', '--input-type=module'],
+      { input: script, encoding: 'utf8' }
+    );
+    assert.strictEqual(status, 0, stderr);
   });
 
   it('should print the correct script if the target is not the main page', async (t) => {

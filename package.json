@@ -1,6 +1,6 @@
 {
   "name": "@puppeteer/replay",
-  "version": "4.0.2",
+  "version": "4.0.3",
   "description": "Replay is a library which provides an API to replay and stringify recordings created using Chrome DevTools Recorder](https://developer.chrome.com/docs/devtools/recorder/)",
   "types": "lib/main.d.ts",
   "main": "lib/main.js",
@@ -44,7 +44,7 @@
     "@types/mime": "4.0.0",
     "@types/node": "26.6.5",
     "@types/ws": "8.18.2",
-    "@typescript/native": "npm:typescript@^7.0.2", 
+    "@typescript/native": "npm:typescript@^7.0.2",
     "cross-env": "10.1.0",
     "eslint": "10.12.0",
     "eslint-config-prettier": "10.1.8",

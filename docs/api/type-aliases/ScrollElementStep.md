@@ -8,4 +8,4 @@
 
 > **ScrollElementStep** = [`ScrollPageStep`](../interfaces/ScrollPageStep.md) & [`StepWithSelectors`](../interfaces/StepWithSelectors.md)
 
-Defined in: [Schema.ts:188](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L188)
+Defined in: [Schema.ts:184](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L184)

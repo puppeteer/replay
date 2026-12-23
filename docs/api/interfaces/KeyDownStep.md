@@ -6,7 +6,7 @@
 
 # Interface: KeyDownStep
 
-Defined in: [Schema.ts:152](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L152)
+Defined in: [Schema.ts:148](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L148)
 
 ## Extends
 
@@ -30,7 +30,7 @@ Defined in: [Schema.ts:54](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **key**: [`Key`](../type-aliases/Key.md)
 
-Defined in: [Schema.ts:154](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L154)
+Defined in: [Schema.ts:150](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L150)
 
 ---
 
@@ -64,7 +64,7 @@ Defined in: [Schema.ts:53](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **type**: [`KeyDown`](../enumerations/StepType.md#keydown)
 
-Defined in: [Schema.ts:153](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L153)
+Defined in: [Schema.ts:149](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L149)
 
 #### Overrides
 

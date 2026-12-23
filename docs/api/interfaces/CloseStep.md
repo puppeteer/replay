@@ -6,7 +6,7 @@
 
 # Interface: CloseStep
 
-Defined in: [Schema.ts:162](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L162)
+Defined in: [Schema.ts:158](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L158)
 
 ## Extends
 
@@ -56,7 +56,7 @@ Defined in: [Schema.ts:53](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **type**: [`Close`](../enumerations/StepType.md#close)
 
-Defined in: [Schema.ts:163](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L163)
+Defined in: [Schema.ts:159](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L159)
 
 #### Overrides
 

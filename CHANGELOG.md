@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [4.0.3](https://github.com/puppeteer/replay/compare/v4.0.2...v4.0.3) (2026-12-23)
+
+
+### Bug Fixes
+
+* count filtered elements in waitForElement ([#1188](https://github.com/puppeteer/replay/issues/1188)) ([db5f05d](https://github.com/puppeteer/replay/commit/db5f05dbdceaa437a45f6c34ec110214c3139aa6))
+* quote non-identifier property names in exported scripts ([#1187](https://github.com/puppeteer/replay/issues/1187)) ([84483db](https://github.com/puppeteer/replay/commit/84483db3f22e9af5cff43cd7fc55ad0d4e56367c))
+
 ## [4.0.2](https://github.com/puppeteer/replay/compare/v4.0.1...v4.0.2) (2026-05-28)
 
 

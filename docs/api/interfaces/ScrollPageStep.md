@@ -6,7 +6,7 @@
 
 # Interface: ScrollPageStep
 
-Defined in: [Schema.ts:176](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L176)
+Defined in: [Schema.ts:172](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L172)
 
 ## Extends
 
@@ -70,7 +70,7 @@ Defined in: [Schema.ts:53](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **type**: [`Scroll`](../enumerations/StepType.md#scroll)
 
-Defined in: [Schema.ts:177](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L177)
+Defined in: [Schema.ts:173](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L173)
 
 #### Overrides
 
@@ -82,7 +82,7 @@ Defined in: [Schema.ts:177](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > `optional` **x?**: `number`
 
-Defined in: [Schema.ts:181](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L181)
+Defined in: [Schema.ts:177](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L177)
 
 Absolute scroll x position in px. Defaults to 0
 
@@ -92,6 +92,6 @@ Absolute scroll x position in px. Defaults to 0
 
 > `optional` **y?**: `number`
 
-Defined in: [Schema.ts:185](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L185)
+Defined in: [Schema.ts:181](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L181)
 
 Absolute scroll y position in px. Defaults to 0

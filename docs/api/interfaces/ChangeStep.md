@@ -6,7 +6,7 @@
 
 # Interface: ChangeStep
 
-Defined in: [Schema.ts:140](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L140)
+Defined in: [Schema.ts:136](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L136)
 
 ## Extends
 
@@ -99,7 +99,7 @@ Defined in: [Schema.ts:53](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **type**: [`Change`](../enumerations/StepType.md#change)
 
-Defined in: [Schema.ts:141](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L141)
+Defined in: [Schema.ts:137](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L137)
 
 #### Overrides
 
@@ -111,4 +111,4 @@ Defined in: [Schema.ts:141](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > **value**: `string`
 
-Defined in: [Schema.ts:142](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L142)
+Defined in: [Schema.ts:138](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L138)

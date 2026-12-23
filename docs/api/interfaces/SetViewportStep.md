@@ -6,7 +6,7 @@
 
 # Interface: SetViewportStep
 
-Defined in: [Schema.ts:166](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L166)
+Defined in: [Schema.ts:162](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L162)
 
 ## Extends
 
@@ -30,7 +30,7 @@ Defined in: [Schema.ts:54](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **deviceScaleFactor**: `number`
 
-Defined in: [Schema.ts:170](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L170)
+Defined in: [Schema.ts:166](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L166)
 
 ---
 
@@ -38,7 +38,7 @@ Defined in: [Schema.ts:170](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > **hasTouch**: `boolean`
 
-Defined in: [Schema.ts:172](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L172)
+Defined in: [Schema.ts:168](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L168)
 
 ---
 
@@ -46,7 +46,7 @@ Defined in: [Schema.ts:172](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > **height**: `number`
 
-Defined in: [Schema.ts:169](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L169)
+Defined in: [Schema.ts:165](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L165)
 
 ---
 
@@ -54,7 +54,7 @@ Defined in: [Schema.ts:169](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > **isLandscape**: `boolean`
 
-Defined in: [Schema.ts:173](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L173)
+Defined in: [Schema.ts:169](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L169)
 
 ---
 
@@ -62,7 +62,7 @@ Defined in: [Schema.ts:173](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > **isMobile**: `boolean`
 
-Defined in: [Schema.ts:171](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L171)
+Defined in: [Schema.ts:167](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L167)
 
 ---
 
@@ -96,7 +96,7 @@ Defined in: [Schema.ts:53](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **type**: [`SetViewport`](../enumerations/StepType.md#setviewport)
 
-Defined in: [Schema.ts:167](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L167)
+Defined in: [Schema.ts:163](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L163)
 
 #### Overrides
 
@@ -108,4 +108,4 @@ Defined in: [Schema.ts:167](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > **width**: `number`
 
-Defined in: [Schema.ts:168](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L168)
+Defined in: [Schema.ts:164](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L164)

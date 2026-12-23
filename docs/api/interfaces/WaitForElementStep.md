@@ -6,7 +6,7 @@
 
 # Interface: WaitForElementStep
 
-Defined in: [Schema.ts:237](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L237)
+Defined in: [Schema.ts:232](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L232)
 
 `waitForElement` allows waiting for the presence (or absence) of the number
 of elements identified by the selector.
@@ -45,7 +45,7 @@ Defined in: [Schema.ts:54](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > `optional` **attributes?**: `object`
 
-Defined in: [Schema.ts:263](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L263)
+Defined in: [Schema.ts:258](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L258)
 
 Whether to also check the element(s) for the given attributes.
 
@@ -59,7 +59,7 @@ Whether to also check the element(s) for the given attributes.
 
 > `optional` **count?**: `number`
 
-Defined in: [Schema.ts:246](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L246)
+Defined in: [Schema.ts:241](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L241)
 
 #### Default Value
 
@@ -85,7 +85,7 @@ Defaults to main frame
 
 > `optional` **operator?**: `">="` \| `"=="` \| `"<="`
 
-Defined in: [Schema.ts:242](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L242)
+Defined in: [Schema.ts:237](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L237)
 
 #### Default Value
 
@@ -97,7 +97,7 @@ Defined in: [Schema.ts:242](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > `optional` **properties?**: `Partial`\<`JSONSerializable`\<`HTMLElement`\>\> & `object`
 
-Defined in: [Schema.ts:257](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L257)
+Defined in: [Schema.ts:252](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L252)
 
 Whether to also check the element(s) for the given properties.
 
@@ -162,7 +162,7 @@ Defined in: [Schema.ts:53](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **type**: [`WaitForElement`](../enumerations/StepType.md#waitforelement)
 
-Defined in: [Schema.ts:238](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L238)
+Defined in: [Schema.ts:233](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L233)
 
 #### Overrides
 
@@ -174,7 +174,7 @@ Defined in: [Schema.ts:238](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > `optional` **visible?**: `boolean`
 
-Defined in: [Schema.ts:253](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L253)
+Defined in: [Schema.ts:248](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L248)
 
 Whether to wait for elements matching this step to be hidden. This can be
 thought of as an inversion of this step.

@@ -6,7 +6,7 @@
 
 # Interface: EmulateNetworkConditionsStep
 
-Defined in: [Schema.ts:145](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L145)
+Defined in: [Schema.ts:141](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L141)
 
 ## Extends
 
@@ -30,7 +30,7 @@ Defined in: [Schema.ts:54](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **download**: `number`
 
-Defined in: [Schema.ts:147](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L147)
+Defined in: [Schema.ts:143](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L143)
 
 ---
 
@@ -38,7 +38,7 @@ Defined in: [Schema.ts:147](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > **latency**: `number`
 
-Defined in: [Schema.ts:149](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L149)
+Defined in: [Schema.ts:145](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L145)
 
 ---
 
@@ -72,7 +72,7 @@ Defined in: [Schema.ts:53](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **type**: [`EmulateNetworkConditions`](../enumerations/StepType.md#emulatenetworkconditions)
 
-Defined in: [Schema.ts:146](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L146)
+Defined in: [Schema.ts:142](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L142)
 
 #### Overrides
 
@@ -84,4 +84,4 @@ Defined in: [Schema.ts:146](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > **upload**: `number`
 
-Defined in: [Schema.ts:148](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L148)
+Defined in: [Schema.ts:144](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L144)

@@ -8,4 +8,4 @@
 
 > **AssertionStep** = [`WaitForElementStep`](../interfaces/WaitForElementStep.md) \| [`WaitForExpressionStep`](../interfaces/WaitForExpressionStep.md)
 
-Defined in: [Schema.ts:286](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L286)
+Defined in: [Schema.ts:281](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L281)

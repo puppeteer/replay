@@ -6,7 +6,7 @@
 
 # Interface: CustomStepParams
 
-Defined in: [Schema.ts:197](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L197)
+Defined in: [Schema.ts:193](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L193)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [Schema.ts:197](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > **name**: `string`
 
-Defined in: [Schema.ts:199](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L199)
+Defined in: [Schema.ts:195](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L195)
 
 ---
 
@@ -22,7 +22,7 @@ Defined in: [Schema.ts:199](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > **parameters**: `unknown`
 
-Defined in: [Schema.ts:200](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L200)
+Defined in: [Schema.ts:196](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L196)
 
 ---
 
@@ -30,4 +30,4 @@ Defined in: [Schema.ts:200](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > **type**: [`CustomStep`](../enumerations/StepType.md#customstep)
 
-Defined in: [Schema.ts:198](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L198)
+Defined in: [Schema.ts:194](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L194)

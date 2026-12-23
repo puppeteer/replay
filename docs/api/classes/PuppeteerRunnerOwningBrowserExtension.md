@@ -6,7 +6,7 @@
 
 # Class: PuppeteerRunnerOwningBrowserExtension
 
-Defined in: [PuppeteerRunnerExtension.ts:271](https://github.com/puppeteer/replay/blob/main/src/PuppeteerRunnerExtension.ts#L271)
+Defined in: [PuppeteerRunnerExtension.ts:272](https://github.com/puppeteer/replay/blob/main/src/PuppeteerRunnerExtension.ts#L272)
 
 ## Extends
 
@@ -50,7 +50,7 @@ Defined in: [PuppeteerRunnerExtension.ts:35](https://github.com/puppeteer/replay
 
 > **afterAllSteps**(): `Promise`\<`void`\>
 
-Defined in: [PuppeteerRunnerExtension.ts:272](https://github.com/puppeteer/replay/blob/main/src/PuppeteerRunnerExtension.ts#L272)
+Defined in: [PuppeteerRunnerExtension.ts:273](https://github.com/puppeteer/replay/blob/main/src/PuppeteerRunnerExtension.ts#L273)
 
 #### Returns
 

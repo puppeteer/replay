@@ -6,7 +6,7 @@
 
 # Interface: HoverStep
 
-Defined in: [Schema.ts:136](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L136)
+Defined in: [Schema.ts:132](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L132)
 
 ## Extends
 
@@ -99,7 +99,7 @@ Defined in: [Schema.ts:53](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **type**: [`Hover`](../enumerations/StepType.md#hover)
 
-Defined in: [Schema.ts:137](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L137)
+Defined in: [Schema.ts:133](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L133)
 
 #### Overrides
 

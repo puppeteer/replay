@@ -6,7 +6,7 @@
 
 # Interface: NavigateStep
 
-Defined in: [Schema.ts:192](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L192)
+Defined in: [Schema.ts:188](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L188)
 
 ## Extends
 
@@ -56,7 +56,7 @@ Defined in: [Schema.ts:53](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **type**: [`Navigate`](../enumerations/StepType.md#navigate)
 
-Defined in: [Schema.ts:193](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L193)
+Defined in: [Schema.ts:189](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L189)
 
 #### Overrides
 
@@ -68,4 +68,4 @@ Defined in: [Schema.ts:193](https://github.com/puppeteer/replay/blob/main/src/Sc
 
 > **url**: `string`
 
-Defined in: [Schema.ts:194](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L194)
+Defined in: [Schema.ts:190](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L190)

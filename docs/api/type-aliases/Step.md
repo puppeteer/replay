@@ -8,4 +8,4 @@
 
 > **Step** = [`UserStep`](UserStep.md) \| [`AssertionStep`](AssertionStep.md)
 
-Defined in: [Schema.ts:288](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L288)
+Defined in: [Schema.ts:283](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L283)

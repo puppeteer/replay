@@ -6,7 +6,7 @@
 
 # Interface: WaitForExpressionStep
 
-Defined in: [Schema.ts:281](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L281)
+Defined in: [Schema.ts:276](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L276)
 
 `waitForExpression` allows for a JavaScript expression to resolve to truthy
 value.
@@ -44,7 +44,7 @@ Defined in: [Schema.ts:54](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **expression**: `string`
 
-Defined in: [Schema.ts:283](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L283)
+Defined in: [Schema.ts:278](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L278)
 
 ---
 
@@ -92,7 +92,7 @@ Defined in: [Schema.ts:53](https://github.com/puppeteer/replay/blob/main/src/Sch
 
 > **type**: [`WaitForExpression`](../enumerations/StepType.md#waitforexpression)
 
-Defined in: [Schema.ts:282](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L282)
+Defined in: [Schema.ts:277](https://github.com/puppeteer/replay/blob/main/src/Schema.ts#L277)
 
 #### Overrides
 

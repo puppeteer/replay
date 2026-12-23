@@ -77,13 +77,14 @@ function format(
   return buffer;
 }
 
+const identifierNamePattern =
+  /^[$_\p{ID_Start}][$\u200C\u200D\p{ID_Continue}]*$/u;
+
 function formatPropertyKey(key: string): string {
-  if (/^[$_\p{ID_Start}][$\u200C\u200D\p{ID_Continue}]*$/u.test(key)) {
-    return key;
+  if (key === '__proto__') {
+    return "['__proto__']";
   }
-  const literal = formatAsJSLiteral(key);
-  // Template literals are only valid as computed property names.
-  return literal.startsWith('`') ? `[${literal}]` : literal;
+  return identifierNamePattern.test(key) ? key : formatAsJSLiteral(key, false);
 }
 
 // Taken from https://source.chromium.org/chromium/chromium/src/+/main:third_party/devtools-frontend/src/front_end/core/platform/string-utilities.ts;l=29;drc=111134437ee51d74433829bed0088f7239e18867.
@@ -107,7 +108,10 @@ const escapedReplacements = new Map([
   ['</script', '\\x3C/script'],
 ]);
 
-export const formatAsJSLiteral = (content: string): string => {
+export const formatAsJSLiteral = (
+  content: string,
+  allowTemplateLiteral = true
+): string => {
   const patternsToEscape =
     /(\\|<(?:!--|\/?script))|(\p{Control})|(\p{Surrogate})/gu;
   const patternsToEscapePlusSingleQuote =
@@ -144,7 +148,11 @@ export const formatAsJSLiteral = (content: string): string => {
   } else if (!content.includes('"')) {
     quote = '"';
     escapedContent = content.replace(patternsToEscape, escapePattern);
-  } else if (!content.includes('`') && !content.includes('${')) {
+  } else if (
+    allowTemplateLiteral &&
+    !content.includes('`') &&
+    !content.includes('${')
+  ) {
     quote = '`';
     escapedContent = content.replace(patternsToEscape, escapePattern);
   } else {

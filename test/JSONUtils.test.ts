@@ -59,6 +59,22 @@ describe('JSONUtils', () => {
     assert.deepStrictEqual(Function(`'use strict';return (${str})`)(), json);
   });
 
+  it('should quote a property key without using a template literal', () => {
+    const key = `both "'" quotes`;
+    const json = { [key]: 1 };
+    const str = formatJSONAsJS(json, '  ');
+    assert.doesNotMatch(str, /`/);
+    assert.deepStrictEqual(Function(`'use strict';return (${str})`)(), json);
+  });
+
+  it('should preserve __proto__ as an own property', () => {
+    const json = { ['__proto__']: { value: 1 } };
+    const str = formatJSONAsJS(json, '  ');
+    const result = Function(`'use strict';return (${str})`)();
+    assert.deepStrictEqual(result, json);
+    assert.equal(Object.getPrototypeOf(result), Object.prototype);
+  });
+
   it('should properly escape <script>', async (t) => {
     t.assert.snapshot(
       formatJSONAsJS(
